@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: task-management-backend
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: DB_HOST
+        value: db-4gep6x6n6h4s73kdoj30-a.oregon-postgres.render.com
+      - key: DB_USER
+        value: task_management_user
+      - key: DB_PASSWORD
+        value: 12345678
+      - key: DB_NAME
+        value: task_management
+      - key: JWT_SECRET
+        value: 750727f9ccb851b941e4386f6bccf57466f06d61aeb809370ae70541e38862431fe869bca1aaf4f4293cd86287fbbb70ea3b0bd5cd2ecf2b9631fecbba564c0e
